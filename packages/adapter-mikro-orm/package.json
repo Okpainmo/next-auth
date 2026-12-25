@@ -38,7 +38,7 @@
   },
   "scripts": {
     "test": "jest --runInBand",
-    "build": "node init && tsc"
+    "build": "node initiate && tsc"
   },
   "peerDependencies": {
     "@mikro-orm/core": "^5"

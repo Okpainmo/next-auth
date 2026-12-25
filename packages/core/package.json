@@ -77,10 +77,10 @@
     }
   },
   "scripts": {
-    "build": "node init && pnpm css && pnpm providers && tsc",
+    "build": "node initiate && pnpm css && pnpm providers && tsc",
     "clean": "rm -rf *.js *.d.ts* lib providers",
     "css": "node scripts/generate-css",
-    "dev": "node init && pnpm css && pnpm providers && tsc -w",
+    "dev": "node initiate && pnpm css && pnpm providers && tsc -w",
     "providers": "node scripts/generate-providers"
   },
   "devDependencies": {

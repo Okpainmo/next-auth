@@ -7,9 +7,9 @@
   },
   "homepage": "https://next-auth-example.vercel.app",
   "scripts": {
-    "dev": "node init && next",
-    "build": "node init && next build",
-    "start": "node init && next start"
+    "dev": "node initiate && next",
+    "build": "node initiate && next build",
+    "start": "node initiate && next start"
   },
   "author": "Iain Collins <me@iaincollins.com>",
   "contributors": [

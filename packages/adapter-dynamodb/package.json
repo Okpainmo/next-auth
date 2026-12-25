@@ -22,7 +22,7 @@
     "test:custom": "CUSTOM_MODEL=1 jest",
     "test": "pnpm test:default && pnpm test:custom",
     "clean": "rm -rf index.*",
-    "build": "node init && pnpm clean && tsc"
+    "build": "node initiate && pnpm clean && tsc"
   },
   "author": "Pol Marnette",
   "contributors": [

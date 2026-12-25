@@ -38,7 +38,7 @@
   "scripts": {
     "test:watch": "./tests/test.sh -w",
     "test": "./tests/test.sh",
-    "build": "node init && tsc"
+    "build": "node initiate && tsc"
   },
   "peerDependencies": {
     "neo4j-driver": "^4.0.0 || ^5.7.0"

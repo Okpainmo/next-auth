@@ -3,9 +3,9 @@
   "repository": "https://github.com/nextauthjs/next-auth",
   "name": "docs",
   "scripts": {
-    "start": "node init && TYPEDOC_WATCH=true docusaurus start --no-open",
-    "dev": "node init && pnpm providers && pnpm snippets && pnpm start",
-    "build": "node init && pnpm providers && docusaurus build",
+    "start": "node initiate && TYPEDOC_WATCH=true docusaurus start --no-open",
+    "dev": "node initiate && pnpm providers && pnpm snippets && pnpm start",
+    "build": "node initiate && pnpm providers && docusaurus build",
     "docusaurus": "docusaurus",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",

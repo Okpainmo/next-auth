@@ -36,7 +36,7 @@
   "scripts": {
     "test": "./tests/test.sh",
     "test:watch": "./tests/test.sh -w",
-    "build": "node init && tsc"
+    "build": "node initiate && tsc"
   },
   "dependencies": {
     "@auth/core": "workspace:*"

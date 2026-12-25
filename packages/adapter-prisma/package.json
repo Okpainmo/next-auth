@@ -43,8 +43,8 @@
     "test:custom": "pnpm init:custom && CUSTOM_MODEL=1 jest",
     "test:mongodb": "./tests/mongodb.test.sh",
     "test": "pnpm test:default && pnpm test:custom && pnpm test:mongodb",
-    "build": "node init && prisma generate && tsc",
-    "dev": "node init && prisma generate && tsc -w",
+    "build": "node initiate && prisma generate && tsc",
+    "dev": "node initiate && prisma generate && tsc -w",
     "studio": "prisma studio"
   },
   "dependencies": {

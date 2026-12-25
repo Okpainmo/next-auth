@@ -37,7 +37,7 @@
     "access": "public"
   },
   "scripts": {
-    "build": "node init && tsc",
+    "build": "node initiate && tsc",
     "test": "./tests/test.sh"
   },
   "devDependencies": {
